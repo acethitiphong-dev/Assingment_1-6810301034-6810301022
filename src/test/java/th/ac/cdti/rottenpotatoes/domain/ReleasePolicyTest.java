@@ -40,28 +40,24 @@ class ReleasePolicyTest {
   @Test
   void unratedMovieIsAllowedOnlyBeforeTheBoundary() {
     assertThat(ReleasePolicy.isAllowed(DAY_BEFORE, null))
-            .as("unrated movie released on %s", DAY_BEFORE)
-            .isTrue();
+        .as("unrated movie released on %s", DAY_BEFORE)
+        .isTrue();
     assertThat(ReleasePolicy.isAllowed(MPAA_START, null))
-            .as("unrated movie released on %s", MPAA_START)
-            .isFalse();
+        .as("unrated movie released on %s", MPAA_START)
+        .isFalse();
   }
 
   @Test
   void nullReleaseDateIsRejected() {
     assertThatThrownBy(() -> ReleasePolicy.requiresRating(null))
-            .isInstanceOf(NullPointerException.class);
+        .isInstanceOf(NullPointerException.class);
     assertThatThrownBy(() -> ReleasePolicy.isAllowed(null, Rating.G))
-            .isInstanceOf(NullPointerException.class);
+        .isInstanceOf(NullPointerException.class);
   }
 
   /** The same boundary, one row per partition: the day before, the boundary day, well after. */
   @ParameterizedTest(name = "released {0} -> rating required: {1}")
-  @CsvSource({
-          "1968-10-31, false",
-          "1968-11-01, true",
-          "1997-12-20, true"
-  })
+  @CsvSource({"1968-10-31, false", "1968-11-01, true", "1997-12-20, true"})
   void requiresRatingAtTheBoundary(LocalDate releaseDate, boolean expected) {
     assertThat(ReleasePolicy.requiresRating(releaseDate)).isEqualTo(expected);
   }

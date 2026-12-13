@@ -16,21 +16,17 @@ class StringCalculatorTest {
   @Test
   void oneNumberIsItself() {
     assertThat(StringCalculator.add("1")).isEqualTo(1);
-
   }
-
 
   @Test
   void twoNumbersAreSummed() {
     assertThat(StringCalculator.add("1,2")).isEqualTo(3);
   }
 
-
   @Test
   void manyNumbersAreSummed() {
     assertThat(StringCalculator.add("1,2,3,4")).isEqualTo(10);
   }
-
 
   @Test
   void newlineSeparatesNumbersToo() {
@@ -40,8 +36,7 @@ class StringCalculatorTest {
   @Test
   void negativesAreRejectedWithTheList() {
     assertThatThrownBy(() -> StringCalculator.add("1,-2,-3"))
-            .isInstanceOf(IllegalArgumentException.class)
-            .hasMessage("negatives not allowed: -2, -3");
+        .isInstanceOf(IllegalArgumentException.class)
+        .hasMessage("negatives not allowed: -2, -3");
   }
-
 }

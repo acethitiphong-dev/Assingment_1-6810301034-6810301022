@@ -22,6 +22,7 @@ public class MovieSteps {
   public void addMovieToTheCatalog(String title, String label, int year) {
     movies.add(new Movie(title, Rating.fromLabel(label), "", LocalDate.of(year, 1, 1)));
   }
+
   @Given("the catalog is empty")
   public void theCatalogIsEmpty() {
     movies.clear();
@@ -30,17 +31,15 @@ public class MovieSteps {
   /** Keeps only the titles, because the Then steps compare titles. */
   @When("I filter movies by rating {string}")
   public void filterMoviesByRating(String label) {
-    shown = new MovieCatalog(movies).byRating(Rating.fromLabel(label)).stream()
-            .map(Movie::title)
-            .toList();
+    shown =
+        new MovieCatalog(movies)
+            .byRating(Rating.fromLabel(label)).stream().map(Movie::title).toList();
   }
 
   /** Asks for every movie, so the limit never hides one. */
   @When("I sort movies newest first")
   public void sortMoviesNewestFirst() {
-    shown = new MovieCatalog(movies).newestFirst(movies.size()).stream()
-            .map(Movie::title)
-            .toList();
+    shown = new MovieCatalog(movies).newestFirst(movies.size()).stream().map(Movie::title).toList();
   }
 
   @When("I sort movies alphabetically")
