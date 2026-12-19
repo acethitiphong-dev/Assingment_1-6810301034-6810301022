@@ -10,8 +10,8 @@ Points and priority are the assistant's guesses. The team estimates them again.
 ## Story 3: Show all movies
 
 Asked by the intent: yes ("In the full list the newest movies come first"; the Lo-Fi of card 1 has a "Show all" link).
-
-```
+  
+``` 
 As a moviegoer
 So that I can see the full movie list after filtering by rating
 I want to clear the rating filter and see every movie, newest first
@@ -23,7 +23,7 @@ I want to clear the rating filter and see every movie, newest first
 - When the catalogue has no movies, I see no movies.
 
 Drafted by: assistant (Claude), edited by ParisonBoomkein
-Confirmed by: not yet confirmed
+Confirmed by: acethitiphong-dev, 2026-12-19
 ```
 
 Points: 1. Priority: Medium.
@@ -47,7 +47,7 @@ I want a movie released before 1 November 1968 to be shown as "Not rated" and ne
 
 Not asked by the intent: comes from the release rule in ReleasePolicy.
 Drafted by: assistant (Claude), edited by ParisonBoomkein
-Confirmed by: not yet confirmed
+Confirmed by: acethitiphong-dev, 2026-12-19
 ```
 
 Points: 2. Priority: Medium.
@@ -71,7 +71,7 @@ I want to pick more than one rating and see the movies that match any of the rat
 
 Open question of the intent: the customer has not decided whether several ratings can be picked.
 Drafted by: assistant (Claude), edited by ParisonBoomkein
-Confirmed by: not yet confirmed
+Confirmed by: acethitiphong-dev, 2026-12-19
 ```
 
 Points: 3. Priority: Low (Icebox until the customer proxy decides).
@@ -92,7 +92,7 @@ I want to type part of a movie title and see only the movies whose title contain
 - When no movie title contains what I typed, for example "xyz", I see no movies and the message "No movies found".
 
 Drafted by: assistant (Claude), edited by ParisonBoomkein
-Confirmed by: not yet confirmed
+Confirmed by: acethitiphong-dev, 2026-12-19
 ```
 
 Points: 2. Priority: Medium.

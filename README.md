@@ -59,8 +59,10 @@ points ของสามเรื่องหลังเป็นค่าป�
 
 ### Velocity
 
-Iteration 0: ยังไม่มี story ที่ Accepted (รอ customer proxy ยืนยัน) velocity = 0 points ในตอนนี้
-customer proxy: `acethitiphong-dev` ยังไม่ได้ยืนยันลำดับ
+### Velocity
+
+Iteration 0: velocity = 5 points (3 + 2)
+customer proxy: `acethitiphong-dev`, 2026-12-19 (ยืนยันแล้ว)
 
 ## ตารางความเสี่ยง (Risk table)
 
