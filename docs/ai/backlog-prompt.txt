@@ -1,0 +1,15 @@
+Tool: Claude (Sonnet 5.5), one chat session, 2026-12-14
+Input given: docs/intent/movie-filter.md (committed before this draft), the release rules in
+ReleasePolicy.java and Movie.java, and the three cards confirmed on 30/11/69 (Filter, Sort, Sad path of Filter).
+
+Prompt (L3 worksheet 9.1, with the story count changed to the 3 stories this pair adds):
+
+Read the intent.md below and draft a product backlog for it.
+
+1. Write 3 user stories in the Connextra form (As a ..., So that ..., I want ...).
+   They must not repeat the three cards that already exist (Filter, Sort, Sad path of Filter).
+2. Give each story acceptance criteria: one happy path and at least one sad path.
+3. Mark every story or criterion that the intent does not ask for.
+4. List every assumption you made that is not in the intent, and every area of concern.
+
+Do not write code. Keep to what the intent asks for.

@@ -28,6 +28,12 @@ public class MovieSteps {
     movies.clear();
   }
 
+  /** An old movie without a rating, allowed only before 1 November 1968. */
+  @Given("a movie {string} with no rating released in {int} is in the catalog")
+  public void addUnratedMovieToTheCatalog(String title, int year) {
+    movies.add(new Movie(title, null, "", LocalDate.of(year, 1, 1)));
+  }
+
   /** Keeps only the titles, because the Then steps compare titles. */
   @When("I filter movies by rating {string}")
   public void filterMoviesByRating(String label) {
