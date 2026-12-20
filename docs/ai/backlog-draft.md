@@ -74,7 +74,7 @@ Drafted by: assistant (Claude), edited by ParisonBoomkein
 Confirmed by: acethitiphong-dev, 2026-12-19
 ```
 
-Points: 3. Priority: Low (Icebox until the customer proxy decides).
+Points: 3. Priority: Low (Backlog; confirmed by the customer proxy 2026-12-19).
 
 ## Story 6: Search movies by title
 

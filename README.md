@@ -47,17 +47,15 @@ board ของทีม:https://cdti-team-kn4zgdxz.atlassian.net/jira/software/
 
 | Story | บทบาท | points | priority | สถานะ | ที่มา |
 |---|---|---|---|---|---|
-| Filter movies by rating | concerned parent | 3 | High | Delivered | บัตรที่ customer proxy ยืนยัน 30/11/69 (รวม sad path) |
-| Sort movies, newest first | moviegoer | 2 | High | Delivered | บัตรที่ customer proxy ยืนยัน 30/11/69 |
-| Show all movies | moviegoer | 1 | Medium | Icebox | ร่างโดย AI แก้โดย ParisonBoomkein ยังไม่ยืนยันจาก customer proxy |
-| Movies before 1 November 1968 have no rating | concerned parent | 2 | Medium | Icebox | ร่างโดย AI intent ไม่ได้ขอ ยังไม่ยืนยันจาก customer proxy |
-| Choose several ratings at once | concerned parent | 3 | Low | Icebox | open question ของ intent ยังไม่ยืนยันจาก customer proxy |
-| Search movies by title | moviegoer | 2 | Medium | Icebox | ร่างโดย AI แก้โดย ParisonBoomkein ยังไม่ยืนยันจาก customer proxy |
+| Filter movies by rating | concerned parent | 3 | High | Accepted | บัตรที่ customer proxy ยืนยัน 30/11/69; Accepted โดย acethitiphong-dev 2026-12-19 |
+| Sort movies, newest first | moviegoer | 2 | High | Accepted | บัตรที่ customer proxy ยืนยัน 30/11/69; Accepted โดย acethitiphong-dev 2026-12-19 |
+| Show all movies | moviegoer | 1 | Medium | Backlog | ร่างโดย AI แก้โดย ParisonBoomkein; ยืนยันโดย acethitiphong-dev 2026-12-19 |
+| Movies before 1 November 1968 have no rating | concerned parent | 2 | Medium | Backlog | ร่างโดย AI (intent ไม่ได้ขอ); ยืนยันโดย acethitiphong-dev 2026-12-19 |
+| Choose several ratings at once | concerned parent | 3 | Low | Backlog | open question ของ intent; ยืนยันโดย acethitiphong-dev 2026-12-19 |
+| Search movies by title | moviegoer | 2 | Medium | Backlog | ร่างโดย AI แก้โดย ParisonBoomkein; ยืนยันโดย acethitiphong-dev 2026-12-19 |
 
 
-points ของสามเรื่องหลังเป็นค่าประมาณจากร่าง ทีมประเมินใหม่ใน requirements clinic
-
-### Velocity
+points ของ story 3 ถึง 6 เป็นค่าประมาณจากร่าง ทีมประเมินใหม่ใน requirements clinic
 
 ### Velocity
 
