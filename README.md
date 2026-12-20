@@ -6,7 +6,7 @@ repository: https://github.com/acethitiphong-dev/Assigment_1-6810301034-68103010
 
 ทีม: Assingment_1-6810301034-6810301022
 คู่ที่เขียน README นี้: `acethitiphong-dev` (นักศึกษา A) และ `ParisonBoomkein` (นักศึกษา B)
-board ของทีม:https://cdti-team-kn4zgdxz.atlassian.net/jira/software/projects/LAB/boards/36?filter=&groupBy=none
+board ของทีม:https://cdti-team-t22g0v2t.atlassian.net/jira/software/projects/RP/boards/5?filter=&groupBy=none
 
 แคตตาล็อกภาพยนตร์สำหรับผู้ปกครองที่อยากเลือกหนังที่เหมาะกับครอบครัว เห็นเฉพาะหนังที่มี rating ที่เลือก
 และเรียงหนังใหม่ก่อน วิสัยทัศน์และหลักฐานจากลูกค้าอยู่ใน `docs/vision.md` และ `docs/intent/movie-filter.md`
