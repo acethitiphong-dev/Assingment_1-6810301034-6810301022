@@ -119,6 +119,24 @@ src/test/resources/features/      Cucumber scenario
 pom.xml                           Java 25, Spring Boot 4.1.2, JaCoCo, Checkstyle (google_checks)
 ```
 
+
+## หลักฐานบอร์ด Jira
+
+บอร์ด: https://cdti-team-t22g0v2t.atlassian.net/jira/software/projects/RP/boards/5
+
+บอร์ดนี้บันทึกย้อนหลังเมื่อ 2026-12-20 ถึง 2026-12-22 ตามสถานะจริงของ repository (Story 1-2 Accepted, Story 3-6 Backlog)
+
+| ขั้น | สถานะบอร์ด | รูป |
+|---|---|---|
+| 1 | Story ทั้ง 6 เรื่องอยู่ Icebox | ![icebox](docs/evidence/01-board-icebox.png) |
+| 2 | customer proxy ย้ายทั้ง 6 เรื่องเป็น Backlog | ![backlog](docs/evidence/02-board-backlog.png) |
+| 3 | Story 1-2 อยู่ Started | ![started](docs/evidence/03a-board-started.png) |
+| 4 | Story 1-2 อยู่ Finished | ![finished](docs/evidence/03b-board-finished.png) |
+| 5 | Story 1-2 อยู่ Delivered | ![delivered](docs/evidence/03c-board-delivered.png) |
+| 6 | customer proxy ย้าย Story 1-2 เป็น Accepted (5 points) | ![accepted](docs/evidence/04-board-accepted.png) |
+| 7 | บอร์ดรวม Story และงานที่ทำแล้ว | ![final](docs/evidence/05-board-final.png) |
+
+
 ## อ้างอิง (References)
 
 1. Google Java Style Guide, https://google.github.io/styleguide/javaguide.html
