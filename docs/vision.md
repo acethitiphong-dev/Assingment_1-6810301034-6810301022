@@ -1,7 +1,7 @@
 # Product vision: Rotten Potatoes
 
 Drafted by: assistant (Claude), 2026-12-14, from docs/intent/movie-filter.md
-Confirmed by: not yet confirmed
+Confirmed by: acethitiphong-dev 
 
 For concerned parents who have to choose a movie that suits their family, Rotten Potatoes is a movie
 catalogue that shows only the movies with the rating the parent chooses, newest first. Unlike opening
